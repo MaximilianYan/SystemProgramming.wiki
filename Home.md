@@ -9,3 +9,4 @@ List of projects:
 |:----------:|:------------:|:------------------|
 | **Spring22** | 001.Dates | Small utility for calculating intervals between two dates, translating it to number of raw days and to numbers of entire years, months, days |
 | **Summer22** | 001.QuadrEquation | [Doxygen documentation](null). Project for solving quadratic equations, with documentation and testing system |
+| **Summer22** | 002.StrLib | [Doxygen documentation](null). Project with implementation of several functions to work with c-style strings, with documentation and testing system |
