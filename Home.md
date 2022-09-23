@@ -1,12 +1,5 @@
 Welcome to the SystemProgramming wiki!
 
-This is the gathering of my educational projects. I'm educating in MIPT, System programming and applied mathematics, in the first grade (now, summer 2022).
+Run away from here, it's useless...
 
-I use raw C and C++ without most modern tools. Compiler - GCC (Mingw32). Also use makefiles and Doxygen.
-
-List of projects:
-| Time block | Project name | Light description |
-|:----------:|:------------:|:------------------|
-| **Spring22** | 001.Dates | Small utility for calculating intervals between two dates, translating it to number of raw days and to numbers of entire years, months, days |
-| **Summer22** | 001.QuadrEquation | [Doxygen documentation](null). Project for solving quadratic equations, with documentation and testing system |
-| **Summer22** | 002.StrLib | [Doxygen documentation](null). Project with implementation of several functions to work with c-style strings, with documentation and testing system |
+**Go to [README.md](https://github.com/MaximilianYan/SystemProgramming/blob/main/README.md).**
